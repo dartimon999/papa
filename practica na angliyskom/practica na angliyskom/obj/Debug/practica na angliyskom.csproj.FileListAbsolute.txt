@@ -1,0 +1,11 @@
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Широких\practica na angliyskom\practica na angliyskom\bin\Debug\Microsoft Access Database.accdb
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Широких\practica na angliyskom\practica na angliyskom\bin\Debug\practica na angliyskom.exe.config
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Широких\practica na angliyskom\practica na angliyskom\bin\Debug\practica na angliyskom.exe
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Широких\practica na angliyskom\practica na angliyskom\bin\Debug\practica na angliyskom.pdb
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Широких\practica na angliyskom\practica na angliyskom\obj\Debug\practica na angliyskom.csproj.AssemblyReference.cache
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Широких\practica na angliyskom\practica na angliyskom\obj\Debug\practica_na_angliyskom.Form1.resources
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Широких\practica na angliyskom\practica na angliyskom\obj\Debug\practica_na_angliyskom.Properties.Resources.resources
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Широких\practica na angliyskom\practica na angliyskom\obj\Debug\practica na angliyskom.csproj.GenerateResource.cache
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Широких\practica na angliyskom\practica na angliyskom\obj\Debug\practica na angliyskom.csproj.CoreCompileInputs.cache
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Широких\practica na angliyskom\practica na angliyskom\obj\Debug\practica na angliyskom.exe
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Широких\practica na angliyskom\practica na angliyskom\obj\Debug\practica na angliyskom.pdb
