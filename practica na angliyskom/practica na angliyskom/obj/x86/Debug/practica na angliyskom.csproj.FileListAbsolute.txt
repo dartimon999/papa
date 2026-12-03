@@ -9,3 +9,17 @@
 \\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Широких\practica na angliyskom\practica na angliyskom\obj\x86\Debug\practica na angliyskom.csproj.CoreCompileInputs.cache
 \\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Широких\practica na angliyskom\practica na angliyskom\obj\x86\Debug\practica na angliyskom.exe
 \\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Широких\practica na angliyskom\practica na angliyskom\obj\x86\Debug\practica na angliyskom.pdb
+C:\Users\HOME\Desktop\Решение Широких\practica na angliyskom\practica na angliyskom\bin\x86\Debug\Microsoft Access Database.accdb
+C:\Users\HOME\Desktop\Решение Широких\practica na angliyskom\practica na angliyskom\bin\x86\Debug\practica na angliyskom.exe.config
+C:\Users\HOME\Desktop\Решение Широких\practica na angliyskom\practica na angliyskom\bin\x86\Debug\practica na angliyskom.exe
+C:\Users\HOME\Desktop\Решение Широких\practica na angliyskom\practica na angliyskom\bin\x86\Debug\practica na angliyskom.pdb
+C:\Users\HOME\Desktop\Решение Широких\practica na angliyskom\practica na angliyskom\obj\x86\Debug\practica na angliyskom.csproj.AssemblyReference.cache
+C:\Users\HOME\Desktop\Решение Широких\practica na angliyskom\practica na angliyskom\obj\x86\Debug\practica_na_angliyskom.Form1.resources
+C:\Users\HOME\Desktop\Решение Широких\practica na angliyskom\practica na angliyskom\obj\x86\Debug\practica_na_angliyskom.Form2.resources
+C:\Users\HOME\Desktop\Решение Широких\practica na angliyskom\practica na angliyskom\obj\x86\Debug\practica_na_angliyskom.FormLogin.resources
+C:\Users\HOME\Desktop\Решение Широких\practica na angliyskom\practica na angliyskom\obj\x86\Debug\practica_na_angliyskom.Properties.Resources.resources
+C:\Users\HOME\Desktop\Решение Широких\practica na angliyskom\practica na angliyskom\obj\x86\Debug\practica na angliyskom.csproj.GenerateResource.cache
+C:\Users\HOME\Desktop\Решение Широких\practica na angliyskom\practica na angliyskom\obj\x86\Debug\practica na angliyskom.csproj.CoreCompileInputs.cache
+C:\Users\HOME\Desktop\Решение Широких\practica na angliyskom\practica na angliyskom\obj\x86\Debug\practica na angliyskom.exe
+C:\Users\HOME\Desktop\Решение Широких\practica na angliyskom\practica na angliyskom\obj\x86\Debug\practica na angliyskom.pdb
+C:\Users\HOME\Desktop\Решение Широких\practica na angliyskom\practica na angliyskom\obj\x86\Debug\practica_na_angliyskom.FormBuy.resources

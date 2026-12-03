@@ -30,50 +30,12 @@
         {
             this.components = new System.ComponentModel.Container();
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
-            this.microsoft_Access_DatabaseDataSet = new practica_na_angliyskom.Microsoft_Access_DatabaseDataSet();
-            this.билетыBindingSource = new System.Windows.Forms.BindingSource(this.components);
-            this.билетыTableAdapter = new practica_na_angliyskom.Microsoft_Access_DatabaseDataSetTableAdapters.БилетыTableAdapter();
-            this.кодБилетаDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.кодЗаказаDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.кодСеансаDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridView2 = new System.Windows.Forms.DataGridView();
-            this.заказыBindingSource = new System.Windows.Forms.BindingSource(this.components);
-            this.заказыTableAdapter = new practica_na_angliyskom.Microsoft_Access_DatabaseDataSetTableAdapters.ЗаказыTableAdapter();
-            this.кодЗаказаDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.кодКлиентаDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.датаПродажиDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridView3 = new System.Windows.Forms.DataGridView();
-            this.залыBindingSource = new System.Windows.Forms.BindingSource(this.components);
-            this.залыTableAdapter = new practica_na_angliyskom.Microsoft_Access_DatabaseDataSetTableAdapters.ЗалыTableAdapter();
-            this.кодЗалаDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.кодКинотеатраDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.номерЗалаDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridView4 = new System.Windows.Forms.DataGridView();
-            this.кинотеатрыBindingSource = new System.Windows.Forms.BindingSource(this.components);
-            this.кинотеатрыTableAdapter = new practica_na_angliyskom.Microsoft_Access_DatabaseDataSetTableAdapters.КинотеатрыTableAdapter();
-            this.кодКинотеатраDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.названиеDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.адресDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridView5 = new System.Windows.Forms.DataGridView();
-            this.клиентыBindingSource = new System.Windows.Forms.BindingSource(this.components);
-            this.клиентыTableAdapter = new practica_na_angliyskom.Microsoft_Access_DatabaseDataSetTableAdapters.КлиентыTableAdapter();
-            this.кодКлиентаDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.фИОDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.телефонDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridView6 = new System.Windows.Forms.DataGridView();
-            this.сеансыBindingSource = new System.Windows.Forms.BindingSource(this.components);
-            this.сеансыTableAdapter = new practica_na_angliyskom.Microsoft_Access_DatabaseDataSetTableAdapters.СеансыTableAdapter();
-            this.кодСеансаDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.кодФильмаDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.кодЗалаDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.ценаDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridView7 = new System.Windows.Forms.DataGridView();
-            this.фильмыBindingSource = new System.Windows.Forms.BindingSource(this.components);
-            this.фильмыTableAdapter = new practica_na_angliyskom.Microsoft_Access_DatabaseDataSetTableAdapters.ФильмыTableAdapter();
-            this.кодФильмаDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.названиеDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.жанрDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.длительностьМинDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.menuStrip1 = new System.Windows.Forms.MenuStrip();
             this.выходToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.таблицыToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -84,22 +46,62 @@
             this.клиентыToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.сеансыToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.фильмыToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.кодФильмаDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.названиеDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.жанрDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.длительностьМинDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.фильмыBindingSource = new System.Windows.Forms.BindingSource(this.components);
+            this.microsoft_Access_DatabaseDataSet = new practica_na_angliyskom.Microsoft_Access_DatabaseDataSet();
+            this.кодСеансаDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.кодФильмаDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.кодЗалаDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.ценаDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.сеансыBindingSource = new System.Windows.Forms.BindingSource(this.components);
+            this.кодКлиентаDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.фИОDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.телефонDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.клиентыBindingSource = new System.Windows.Forms.BindingSource(this.components);
+            this.кодКинотеатраDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.названиеDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.адресDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.кинотеатрыBindingSource = new System.Windows.Forms.BindingSource(this.components);
+            this.кодЗалаDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.кодКинотеатраDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.номерЗалаDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.залыBindingSource = new System.Windows.Forms.BindingSource(this.components);
+            this.кодЗаказаDataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.кодКлиентаDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.датаПродажиDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.заказыBindingSource = new System.Windows.Forms.BindingSource(this.components);
+            this.кодБилетаDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.кодЗаказаDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.кодСеансаDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.билетыBindingSource = new System.Windows.Forms.BindingSource(this.components);
+            this.билетыTableAdapter = new practica_na_angliyskom.Microsoft_Access_DatabaseDataSetTableAdapters.БилетыTableAdapter();
+            this.заказыTableAdapter = new practica_na_angliyskom.Microsoft_Access_DatabaseDataSetTableAdapters.ЗаказыTableAdapter();
+            this.залыTableAdapter = new practica_na_angliyskom.Microsoft_Access_DatabaseDataSetTableAdapters.ЗалыTableAdapter();
+            this.кинотеатрыTableAdapter = new practica_na_angliyskom.Microsoft_Access_DatabaseDataSetTableAdapters.КинотеатрыTableAdapter();
+            this.клиентыTableAdapter = new practica_na_angliyskom.Microsoft_Access_DatabaseDataSetTableAdapters.КлиентыTableAdapter();
+            this.сеансыTableAdapter = new practica_na_angliyskom.Microsoft_Access_DatabaseDataSetTableAdapters.СеансыTableAdapter();
+            this.фильмыTableAdapter = new practica_na_angliyskom.Microsoft_Access_DatabaseDataSetTableAdapters.ФильмыTableAdapter();
+            this.купитьБилетToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.удалитьЗаписьToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.microsoft_Access_DatabaseDataSet)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.билетыBindingSource)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView2)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.заказыBindingSource)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView3)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.залыBindingSource)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView4)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.кинотеатрыBindingSource)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView5)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.клиентыBindingSource)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView6)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.сеансыBindingSource)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView7)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.фильмыBindingSource)).BeginInit();
             this.menuStrip1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.фильмыBindingSource)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.microsoft_Access_DatabaseDataSet)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.сеансыBindingSource)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.клиентыBindingSource)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.кинотеатрыBindingSource)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.залыBindingSource)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.заказыBindingSource)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.билетыBindingSource)).BeginInit();
             this.SuspendLayout();
             // 
             // dataGridView1
@@ -118,39 +120,6 @@
             this.dataGridView1.TabIndex = 0;
             this.dataGridView1.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
             // 
-            // microsoft_Access_DatabaseDataSet
-            // 
-            this.microsoft_Access_DatabaseDataSet.DataSetName = "Microsoft_Access_DatabaseDataSet";
-            this.microsoft_Access_DatabaseDataSet.SchemaSerializationMode = System.Data.SchemaSerializationMode.IncludeSchema;
-            // 
-            // билетыBindingSource
-            // 
-            this.билетыBindingSource.DataMember = "Билеты";
-            this.билетыBindingSource.DataSource = this.microsoft_Access_DatabaseDataSet;
-            this.билетыBindingSource.CurrentChanged += new System.EventHandler(this.билетыBindingSource_CurrentChanged);
-            // 
-            // билетыTableAdapter
-            // 
-            this.билетыTableAdapter.ClearBeforeFill = true;
-            // 
-            // кодБилетаDataGridViewTextBoxColumn
-            // 
-            this.кодБилетаDataGridViewTextBoxColumn.DataPropertyName = "КодБилета";
-            this.кодБилетаDataGridViewTextBoxColumn.HeaderText = "КодБилета";
-            this.кодБилетаDataGridViewTextBoxColumn.Name = "кодБилетаDataGridViewTextBoxColumn";
-            // 
-            // кодЗаказаDataGridViewTextBoxColumn
-            // 
-            this.кодЗаказаDataGridViewTextBoxColumn.DataPropertyName = "КодЗаказа";
-            this.кодЗаказаDataGridViewTextBoxColumn.HeaderText = "КодЗаказа";
-            this.кодЗаказаDataGridViewTextBoxColumn.Name = "кодЗаказаDataGridViewTextBoxColumn";
-            // 
-            // кодСеансаDataGridViewTextBoxColumn
-            // 
-            this.кодСеансаDataGridViewTextBoxColumn.DataPropertyName = "КодСеанса";
-            this.кодСеансаDataGridViewTextBoxColumn.HeaderText = "КодСеанса";
-            this.кодСеансаDataGridViewTextBoxColumn.Name = "кодСеансаDataGridViewTextBoxColumn";
-            // 
             // dataGridView2
             // 
             this.dataGridView2.AutoGenerateColumns = false;
@@ -166,34 +135,6 @@
             this.dataGridView2.Size = new System.Drawing.Size(800, 426);
             this.dataGridView2.TabIndex = 1;
             this.dataGridView2.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView2_CellContentClick);
-            // 
-            // заказыBindingSource
-            // 
-            this.заказыBindingSource.DataMember = "Заказы";
-            this.заказыBindingSource.DataSource = this.microsoft_Access_DatabaseDataSet;
-            this.заказыBindingSource.CurrentChanged += new System.EventHandler(this.заказыBindingSource_CurrentChanged);
-            // 
-            // заказыTableAdapter
-            // 
-            this.заказыTableAdapter.ClearBeforeFill = true;
-            // 
-            // кодЗаказаDataGridViewTextBoxColumn1
-            // 
-            this.кодЗаказаDataGridViewTextBoxColumn1.DataPropertyName = "КодЗаказа";
-            this.кодЗаказаDataGridViewTextBoxColumn1.HeaderText = "КодЗаказа";
-            this.кодЗаказаDataGridViewTextBoxColumn1.Name = "кодЗаказаDataGridViewTextBoxColumn1";
-            // 
-            // кодКлиентаDataGridViewTextBoxColumn
-            // 
-            this.кодКлиентаDataGridViewTextBoxColumn.DataPropertyName = "КодКлиента";
-            this.кодКлиентаDataGridViewTextBoxColumn.HeaderText = "КодКлиента";
-            this.кодКлиентаDataGridViewTextBoxColumn.Name = "кодКлиентаDataGridViewTextBoxColumn";
-            // 
-            // датаПродажиDataGridViewTextBoxColumn
-            // 
-            this.датаПродажиDataGridViewTextBoxColumn.DataPropertyName = "ДатаПродажи";
-            this.датаПродажиDataGridViewTextBoxColumn.HeaderText = "ДатаПродажи";
-            this.датаПродажиDataGridViewTextBoxColumn.Name = "датаПродажиDataGridViewTextBoxColumn";
             // 
             // dataGridView3
             // 
@@ -211,34 +152,6 @@
             this.dataGridView3.TabIndex = 2;
             this.dataGridView3.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView3_CellContentClick);
             // 
-            // залыBindingSource
-            // 
-            this.залыBindingSource.DataMember = "Залы";
-            this.залыBindingSource.DataSource = this.microsoft_Access_DatabaseDataSet;
-            this.залыBindingSource.CurrentChanged += new System.EventHandler(this.залыBindingSource_CurrentChanged);
-            // 
-            // залыTableAdapter
-            // 
-            this.залыTableAdapter.ClearBeforeFill = true;
-            // 
-            // кодЗалаDataGridViewTextBoxColumn
-            // 
-            this.кодЗалаDataGridViewTextBoxColumn.DataPropertyName = "КодЗала";
-            this.кодЗалаDataGridViewTextBoxColumn.HeaderText = "КодЗала";
-            this.кодЗалаDataGridViewTextBoxColumn.Name = "кодЗалаDataGridViewTextBoxColumn";
-            // 
-            // кодКинотеатраDataGridViewTextBoxColumn
-            // 
-            this.кодКинотеатраDataGridViewTextBoxColumn.DataPropertyName = "КодКинотеатра";
-            this.кодКинотеатраDataGridViewTextBoxColumn.HeaderText = "КодКинотеатра";
-            this.кодКинотеатраDataGridViewTextBoxColumn.Name = "кодКинотеатраDataGridViewTextBoxColumn";
-            // 
-            // номерЗалаDataGridViewTextBoxColumn
-            // 
-            this.номерЗалаDataGridViewTextBoxColumn.DataPropertyName = "НомерЗала";
-            this.номерЗалаDataGridViewTextBoxColumn.HeaderText = "НомерЗала";
-            this.номерЗалаDataGridViewTextBoxColumn.Name = "номерЗалаDataGridViewTextBoxColumn";
-            // 
             // dataGridView4
             // 
             this.dataGridView4.AutoGenerateColumns = false;
@@ -255,34 +168,6 @@
             this.dataGridView4.TabIndex = 3;
             this.dataGridView4.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView4_CellContentClick);
             // 
-            // кинотеатрыBindingSource
-            // 
-            this.кинотеатрыBindingSource.DataMember = "Кинотеатры";
-            this.кинотеатрыBindingSource.DataSource = this.microsoft_Access_DatabaseDataSet;
-            this.кинотеатрыBindingSource.CurrentChanged += new System.EventHandler(this.кинотеатрыBindingSource_CurrentChanged);
-            // 
-            // кинотеатрыTableAdapter
-            // 
-            this.кинотеатрыTableAdapter.ClearBeforeFill = true;
-            // 
-            // кодКинотеатраDataGridViewTextBoxColumn1
-            // 
-            this.кодКинотеатраDataGridViewTextBoxColumn1.DataPropertyName = "КодКинотеатра";
-            this.кодКинотеатраDataGridViewTextBoxColumn1.HeaderText = "КодКинотеатра";
-            this.кодКинотеатраDataGridViewTextBoxColumn1.Name = "кодКинотеатраDataGridViewTextBoxColumn1";
-            // 
-            // названиеDataGridViewTextBoxColumn
-            // 
-            this.названиеDataGridViewTextBoxColumn.DataPropertyName = "Название";
-            this.названиеDataGridViewTextBoxColumn.HeaderText = "Название";
-            this.названиеDataGridViewTextBoxColumn.Name = "названиеDataGridViewTextBoxColumn";
-            // 
-            // адресDataGridViewTextBoxColumn
-            // 
-            this.адресDataGridViewTextBoxColumn.DataPropertyName = "Адрес";
-            this.адресDataGridViewTextBoxColumn.HeaderText = "Адрес";
-            this.адресDataGridViewTextBoxColumn.Name = "адресDataGridViewTextBoxColumn";
-            // 
             // dataGridView5
             // 
             this.dataGridView5.AutoGenerateColumns = false;
@@ -298,34 +183,6 @@
             this.dataGridView5.Size = new System.Drawing.Size(800, 426);
             this.dataGridView5.TabIndex = 4;
             this.dataGridView5.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView5_CellContentClick);
-            // 
-            // клиентыBindingSource
-            // 
-            this.клиентыBindingSource.DataMember = "Клиенты";
-            this.клиентыBindingSource.DataSource = this.microsoft_Access_DatabaseDataSet;
-            this.клиентыBindingSource.CurrentChanged += new System.EventHandler(this.клиентыBindingSource_CurrentChanged);
-            // 
-            // клиентыTableAdapter
-            // 
-            this.клиентыTableAdapter.ClearBeforeFill = true;
-            // 
-            // кодКлиентаDataGridViewTextBoxColumn1
-            // 
-            this.кодКлиентаDataGridViewTextBoxColumn1.DataPropertyName = "КодКлиента";
-            this.кодКлиентаDataGridViewTextBoxColumn1.HeaderText = "КодКлиента";
-            this.кодКлиентаDataGridViewTextBoxColumn1.Name = "кодКлиентаDataGridViewTextBoxColumn1";
-            // 
-            // фИОDataGridViewTextBoxColumn
-            // 
-            this.фИОDataGridViewTextBoxColumn.DataPropertyName = "ФИО";
-            this.фИОDataGridViewTextBoxColumn.HeaderText = "ФИО";
-            this.фИОDataGridViewTextBoxColumn.Name = "фИОDataGridViewTextBoxColumn";
-            // 
-            // телефонDataGridViewTextBoxColumn
-            // 
-            this.телефонDataGridViewTextBoxColumn.DataPropertyName = "Телефон";
-            this.телефонDataGridViewTextBoxColumn.HeaderText = "Телефон";
-            this.телефонDataGridViewTextBoxColumn.Name = "телефонDataGridViewTextBoxColumn";
             // 
             // dataGridView6
             // 
@@ -344,40 +201,6 @@
             this.dataGridView6.TabIndex = 5;
             this.dataGridView6.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView6_CellContentClick);
             // 
-            // сеансыBindingSource
-            // 
-            this.сеансыBindingSource.DataMember = "Сеансы";
-            this.сеансыBindingSource.DataSource = this.microsoft_Access_DatabaseDataSet;
-            this.сеансыBindingSource.CurrentChanged += new System.EventHandler(this.сеансыBindingSource_CurrentChanged);
-            // 
-            // сеансыTableAdapter
-            // 
-            this.сеансыTableAdapter.ClearBeforeFill = true;
-            // 
-            // кодСеансаDataGridViewTextBoxColumn1
-            // 
-            this.кодСеансаDataGridViewTextBoxColumn1.DataPropertyName = "КодСеанса";
-            this.кодСеансаDataGridViewTextBoxColumn1.HeaderText = "КодСеанса";
-            this.кодСеансаDataGridViewTextBoxColumn1.Name = "кодСеансаDataGridViewTextBoxColumn1";
-            // 
-            // кодФильмаDataGridViewTextBoxColumn
-            // 
-            this.кодФильмаDataGridViewTextBoxColumn.DataPropertyName = "КодФильма";
-            this.кодФильмаDataGridViewTextBoxColumn.HeaderText = "КодФильма";
-            this.кодФильмаDataGridViewTextBoxColumn.Name = "кодФильмаDataGridViewTextBoxColumn";
-            // 
-            // кодЗалаDataGridViewTextBoxColumn1
-            // 
-            this.кодЗалаDataGridViewTextBoxColumn1.DataPropertyName = "КодЗала";
-            this.кодЗалаDataGridViewTextBoxColumn1.HeaderText = "КодЗала";
-            this.кодЗалаDataGridViewTextBoxColumn1.Name = "кодЗалаDataGridViewTextBoxColumn1";
-            // 
-            // ценаDataGridViewTextBoxColumn
-            // 
-            this.ценаDataGridViewTextBoxColumn.DataPropertyName = "Цена";
-            this.ценаDataGridViewTextBoxColumn.HeaderText = "Цена";
-            this.ценаDataGridViewTextBoxColumn.Name = "ценаDataGridViewTextBoxColumn";
-            // 
             // dataGridView7
             // 
             this.dataGridView7.AutoGenerateColumns = false;
@@ -395,45 +218,13 @@
             this.dataGridView7.TabIndex = 6;
             this.dataGridView7.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView7_CellContentClick);
             // 
-            // фильмыBindingSource
-            // 
-            this.фильмыBindingSource.DataMember = "Фильмы";
-            this.фильмыBindingSource.DataSource = this.microsoft_Access_DatabaseDataSet;
-            this.фильмыBindingSource.CurrentChanged += new System.EventHandler(this.фильмыBindingSource_CurrentChanged);
-            // 
-            // фильмыTableAdapter
-            // 
-            this.фильмыTableAdapter.ClearBeforeFill = true;
-            // 
-            // кодФильмаDataGridViewTextBoxColumn1
-            // 
-            this.кодФильмаDataGridViewTextBoxColumn1.DataPropertyName = "КодФильма";
-            this.кодФильмаDataGridViewTextBoxColumn1.HeaderText = "КодФильма";
-            this.кодФильмаDataGridViewTextBoxColumn1.Name = "кодФильмаDataGridViewTextBoxColumn1";
-            // 
-            // названиеDataGridViewTextBoxColumn1
-            // 
-            this.названиеDataGridViewTextBoxColumn1.DataPropertyName = "Название";
-            this.названиеDataGridViewTextBoxColumn1.HeaderText = "Название";
-            this.названиеDataGridViewTextBoxColumn1.Name = "названиеDataGridViewTextBoxColumn1";
-            // 
-            // жанрDataGridViewTextBoxColumn
-            // 
-            this.жанрDataGridViewTextBoxColumn.DataPropertyName = "Жанр";
-            this.жанрDataGridViewTextBoxColumn.HeaderText = "Жанр";
-            this.жанрDataGridViewTextBoxColumn.Name = "жанрDataGridViewTextBoxColumn";
-            // 
-            // длительностьМинDataGridViewTextBoxColumn
-            // 
-            this.длительностьМинDataGridViewTextBoxColumn.DataPropertyName = "ДлительностьМин";
-            this.длительностьМинDataGridViewTextBoxColumn.HeaderText = "ДлительностьМин";
-            this.длительностьМинDataGridViewTextBoxColumn.Name = "длительностьМинDataGridViewTextBoxColumn";
-            // 
             // menuStrip1
             // 
             this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.выходToolStripMenuItem,
-            this.таблицыToolStripMenuItem});
+            this.таблицыToolStripMenuItem,
+            this.купитьБилетToolStripMenuItem,
+            this.удалитьЗаписьToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
             this.menuStrip1.Size = new System.Drawing.Size(800, 24);
@@ -443,7 +234,7 @@
             // выходToolStripMenuItem
             // 
             this.выходToolStripMenuItem.Name = "выходToolStripMenuItem";
-            this.выходToolStripMenuItem.Size = new System.Drawing.Size(52, 20);
+            this.выходToolStripMenuItem.Size = new System.Drawing.Size(53, 20);
             this.выходToolStripMenuItem.Text = "выход";
             this.выходToolStripMenuItem.Click += new System.EventHandler(this.выходToolStripMenuItem_Click);
             // 
@@ -510,6 +301,233 @@
             this.фильмыToolStripMenuItem.Text = "фильмы";
             this.фильмыToolStripMenuItem.Click += new System.EventHandler(this.фильмыToolStripMenuItem_Click);
             // 
+            // кодФильмаDataGridViewTextBoxColumn1
+            // 
+            this.кодФильмаDataGridViewTextBoxColumn1.DataPropertyName = "КодФильма";
+            this.кодФильмаDataGridViewTextBoxColumn1.HeaderText = "КодФильма";
+            this.кодФильмаDataGridViewTextBoxColumn1.Name = "кодФильмаDataGridViewTextBoxColumn1";
+            // 
+            // названиеDataGridViewTextBoxColumn1
+            // 
+            this.названиеDataGridViewTextBoxColumn1.DataPropertyName = "Название";
+            this.названиеDataGridViewTextBoxColumn1.HeaderText = "Название";
+            this.названиеDataGridViewTextBoxColumn1.Name = "названиеDataGridViewTextBoxColumn1";
+            // 
+            // жанрDataGridViewTextBoxColumn
+            // 
+            this.жанрDataGridViewTextBoxColumn.DataPropertyName = "Жанр";
+            this.жанрDataGridViewTextBoxColumn.HeaderText = "Жанр";
+            this.жанрDataGridViewTextBoxColumn.Name = "жанрDataGridViewTextBoxColumn";
+            // 
+            // длительностьМинDataGridViewTextBoxColumn
+            // 
+            this.длительностьМинDataGridViewTextBoxColumn.DataPropertyName = "ДлительностьМин";
+            this.длительностьМинDataGridViewTextBoxColumn.HeaderText = "ДлительностьМин";
+            this.длительностьМинDataGridViewTextBoxColumn.Name = "длительностьМинDataGridViewTextBoxColumn";
+            // 
+            // фильмыBindingSource
+            // 
+            this.фильмыBindingSource.DataMember = "Фильмы";
+            this.фильмыBindingSource.DataSource = this.microsoft_Access_DatabaseDataSet;
+            this.фильмыBindingSource.CurrentChanged += new System.EventHandler(this.фильмыBindingSource_CurrentChanged);
+            // 
+            // microsoft_Access_DatabaseDataSet
+            // 
+            this.microsoft_Access_DatabaseDataSet.DataSetName = "Microsoft_Access_DatabaseDataSet";
+            this.microsoft_Access_DatabaseDataSet.SchemaSerializationMode = System.Data.SchemaSerializationMode.IncludeSchema;
+            // 
+            // кодСеансаDataGridViewTextBoxColumn1
+            // 
+            this.кодСеансаDataGridViewTextBoxColumn1.DataPropertyName = "КодСеанса";
+            this.кодСеансаDataGridViewTextBoxColumn1.HeaderText = "КодСеанса";
+            this.кодСеансаDataGridViewTextBoxColumn1.Name = "кодСеансаDataGridViewTextBoxColumn1";
+            // 
+            // кодФильмаDataGridViewTextBoxColumn
+            // 
+            this.кодФильмаDataGridViewTextBoxColumn.DataPropertyName = "КодФильма";
+            this.кодФильмаDataGridViewTextBoxColumn.HeaderText = "КодФильма";
+            this.кодФильмаDataGridViewTextBoxColumn.Name = "кодФильмаDataGridViewTextBoxColumn";
+            // 
+            // кодЗалаDataGridViewTextBoxColumn1
+            // 
+            this.кодЗалаDataGridViewTextBoxColumn1.DataPropertyName = "КодЗала";
+            this.кодЗалаDataGridViewTextBoxColumn1.HeaderText = "КодЗала";
+            this.кодЗалаDataGridViewTextBoxColumn1.Name = "кодЗалаDataGridViewTextBoxColumn1";
+            // 
+            // ценаDataGridViewTextBoxColumn
+            // 
+            this.ценаDataGridViewTextBoxColumn.DataPropertyName = "Цена";
+            this.ценаDataGridViewTextBoxColumn.HeaderText = "Цена";
+            this.ценаDataGridViewTextBoxColumn.Name = "ценаDataGridViewTextBoxColumn";
+            // 
+            // сеансыBindingSource
+            // 
+            this.сеансыBindingSource.DataMember = "Сеансы";
+            this.сеансыBindingSource.DataSource = this.microsoft_Access_DatabaseDataSet;
+            this.сеансыBindingSource.CurrentChanged += new System.EventHandler(this.сеансыBindingSource_CurrentChanged);
+            // 
+            // кодКлиентаDataGridViewTextBoxColumn1
+            // 
+            this.кодКлиентаDataGridViewTextBoxColumn1.DataPropertyName = "КодКлиента";
+            this.кодКлиентаDataGridViewTextBoxColumn1.HeaderText = "КодКлиента";
+            this.кодКлиентаDataGridViewTextBoxColumn1.Name = "кодКлиентаDataGridViewTextBoxColumn1";
+            // 
+            // фИОDataGridViewTextBoxColumn
+            // 
+            this.фИОDataGridViewTextBoxColumn.DataPropertyName = "ФИО";
+            this.фИОDataGridViewTextBoxColumn.HeaderText = "ФИО";
+            this.фИОDataGridViewTextBoxColumn.Name = "фИОDataGridViewTextBoxColumn";
+            // 
+            // телефонDataGridViewTextBoxColumn
+            // 
+            this.телефонDataGridViewTextBoxColumn.DataPropertyName = "Телефон";
+            this.телефонDataGridViewTextBoxColumn.HeaderText = "Телефон";
+            this.телефонDataGridViewTextBoxColumn.Name = "телефонDataGridViewTextBoxColumn";
+            // 
+            // клиентыBindingSource
+            // 
+            this.клиентыBindingSource.DataMember = "Клиенты";
+            this.клиентыBindingSource.DataSource = this.microsoft_Access_DatabaseDataSet;
+            this.клиентыBindingSource.CurrentChanged += new System.EventHandler(this.клиентыBindingSource_CurrentChanged);
+            // 
+            // кодКинотеатраDataGridViewTextBoxColumn1
+            // 
+            this.кодКинотеатраDataGridViewTextBoxColumn1.DataPropertyName = "КодКинотеатра";
+            this.кодКинотеатраDataGridViewTextBoxColumn1.HeaderText = "КодКинотеатра";
+            this.кодКинотеатраDataGridViewTextBoxColumn1.Name = "кодКинотеатраDataGridViewTextBoxColumn1";
+            // 
+            // названиеDataGridViewTextBoxColumn
+            // 
+            this.названиеDataGridViewTextBoxColumn.DataPropertyName = "Название";
+            this.названиеDataGridViewTextBoxColumn.HeaderText = "Название";
+            this.названиеDataGridViewTextBoxColumn.Name = "названиеDataGridViewTextBoxColumn";
+            // 
+            // адресDataGridViewTextBoxColumn
+            // 
+            this.адресDataGridViewTextBoxColumn.DataPropertyName = "Адрес";
+            this.адресDataGridViewTextBoxColumn.HeaderText = "Адрес";
+            this.адресDataGridViewTextBoxColumn.Name = "адресDataGridViewTextBoxColumn";
+            // 
+            // кинотеатрыBindingSource
+            // 
+            this.кинотеатрыBindingSource.DataMember = "Кинотеатры";
+            this.кинотеатрыBindingSource.DataSource = this.microsoft_Access_DatabaseDataSet;
+            this.кинотеатрыBindingSource.CurrentChanged += new System.EventHandler(this.кинотеатрыBindingSource_CurrentChanged);
+            // 
+            // кодЗалаDataGridViewTextBoxColumn
+            // 
+            this.кодЗалаDataGridViewTextBoxColumn.DataPropertyName = "КодЗала";
+            this.кодЗалаDataGridViewTextBoxColumn.HeaderText = "КодЗала";
+            this.кодЗалаDataGridViewTextBoxColumn.Name = "кодЗалаDataGridViewTextBoxColumn";
+            // 
+            // кодКинотеатраDataGridViewTextBoxColumn
+            // 
+            this.кодКинотеатраDataGridViewTextBoxColumn.DataPropertyName = "КодКинотеатра";
+            this.кодКинотеатраDataGridViewTextBoxColumn.HeaderText = "КодКинотеатра";
+            this.кодКинотеатраDataGridViewTextBoxColumn.Name = "кодКинотеатраDataGridViewTextBoxColumn";
+            // 
+            // номерЗалаDataGridViewTextBoxColumn
+            // 
+            this.номерЗалаDataGridViewTextBoxColumn.DataPropertyName = "НомерЗала";
+            this.номерЗалаDataGridViewTextBoxColumn.HeaderText = "НомерЗала";
+            this.номерЗалаDataGridViewTextBoxColumn.Name = "номерЗалаDataGridViewTextBoxColumn";
+            // 
+            // залыBindingSource
+            // 
+            this.залыBindingSource.DataMember = "Залы";
+            this.залыBindingSource.DataSource = this.microsoft_Access_DatabaseDataSet;
+            this.залыBindingSource.CurrentChanged += new System.EventHandler(this.залыBindingSource_CurrentChanged);
+            // 
+            // кодЗаказаDataGridViewTextBoxColumn1
+            // 
+            this.кодЗаказаDataGridViewTextBoxColumn1.DataPropertyName = "КодЗаказа";
+            this.кодЗаказаDataGridViewTextBoxColumn1.HeaderText = "КодЗаказа";
+            this.кодЗаказаDataGridViewTextBoxColumn1.Name = "кодЗаказаDataGridViewTextBoxColumn1";
+            // 
+            // кодКлиентаDataGridViewTextBoxColumn
+            // 
+            this.кодКлиентаDataGridViewTextBoxColumn.DataPropertyName = "КодКлиента";
+            this.кодКлиентаDataGridViewTextBoxColumn.HeaderText = "КодКлиента";
+            this.кодКлиентаDataGridViewTextBoxColumn.Name = "кодКлиентаDataGridViewTextBoxColumn";
+            // 
+            // датаПродажиDataGridViewTextBoxColumn
+            // 
+            this.датаПродажиDataGridViewTextBoxColumn.DataPropertyName = "ДатаПродажи";
+            this.датаПродажиDataGridViewTextBoxColumn.HeaderText = "ДатаПродажи";
+            this.датаПродажиDataGridViewTextBoxColumn.Name = "датаПродажиDataGridViewTextBoxColumn";
+            // 
+            // заказыBindingSource
+            // 
+            this.заказыBindingSource.DataMember = "Заказы";
+            this.заказыBindingSource.DataSource = this.microsoft_Access_DatabaseDataSet;
+            this.заказыBindingSource.CurrentChanged += new System.EventHandler(this.заказыBindingSource_CurrentChanged);
+            // 
+            // кодБилетаDataGridViewTextBoxColumn
+            // 
+            this.кодБилетаDataGridViewTextBoxColumn.DataPropertyName = "КодБилета";
+            this.кодБилетаDataGridViewTextBoxColumn.HeaderText = "КодБилета";
+            this.кодБилетаDataGridViewTextBoxColumn.Name = "кодБилетаDataGridViewTextBoxColumn";
+            // 
+            // кодЗаказаDataGridViewTextBoxColumn
+            // 
+            this.кодЗаказаDataGridViewTextBoxColumn.DataPropertyName = "КодЗаказа";
+            this.кодЗаказаDataGridViewTextBoxColumn.HeaderText = "КодЗаказа";
+            this.кодЗаказаDataGridViewTextBoxColumn.Name = "кодЗаказаDataGridViewTextBoxColumn";
+            // 
+            // кодСеансаDataGridViewTextBoxColumn
+            // 
+            this.кодСеансаDataGridViewTextBoxColumn.DataPropertyName = "КодСеанса";
+            this.кодСеансаDataGridViewTextBoxColumn.HeaderText = "КодСеанса";
+            this.кодСеансаDataGridViewTextBoxColumn.Name = "кодСеансаDataGridViewTextBoxColumn";
+            // 
+            // билетыBindingSource
+            // 
+            this.билетыBindingSource.DataMember = "Билеты";
+            this.билетыBindingSource.DataSource = this.microsoft_Access_DatabaseDataSet;
+            this.билетыBindingSource.CurrentChanged += new System.EventHandler(this.билетыBindingSource_CurrentChanged);
+            // 
+            // билетыTableAdapter
+            // 
+            this.билетыTableAdapter.ClearBeforeFill = true;
+            // 
+            // заказыTableAdapter
+            // 
+            this.заказыTableAdapter.ClearBeforeFill = true;
+            // 
+            // залыTableAdapter
+            // 
+            this.залыTableAdapter.ClearBeforeFill = true;
+            // 
+            // кинотеатрыTableAdapter
+            // 
+            this.кинотеатрыTableAdapter.ClearBeforeFill = true;
+            // 
+            // клиентыTableAdapter
+            // 
+            this.клиентыTableAdapter.ClearBeforeFill = true;
+            // 
+            // сеансыTableAdapter
+            // 
+            this.сеансыTableAdapter.ClearBeforeFill = true;
+            // 
+            // фильмыTableAdapter
+            // 
+            this.фильмыTableAdapter.ClearBeforeFill = true;
+            // 
+            // купитьБилетToolStripMenuItem
+            // 
+            this.купитьБилетToolStripMenuItem.Name = "купитьБилетToolStripMenuItem";
+            this.купитьБилетToolStripMenuItem.Size = new System.Drawing.Size(92, 20);
+            this.купитьБилетToolStripMenuItem.Text = "Купить билет";
+            this.купитьБилетToolStripMenuItem.Click += new System.EventHandler(this.купитьБилетToolStripMenuItem_Click);
+            // 
+            // удалитьЗаписьToolStripMenuItem
+            // 
+            this.удалитьЗаписьToolStripMenuItem.Name = "удалитьЗаписьToolStripMenuItem";
+            this.удалитьЗаписьToolStripMenuItem.Size = new System.Drawing.Size(103, 20);
+            this.удалитьЗаписьToolStripMenuItem.Text = "Удалить запись";
+            this.удалитьЗаписьToolStripMenuItem.Click += new System.EventHandler(this.удалитьЗаписьToolStripMenuItem_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -528,22 +546,22 @@
             this.Text = "Form1";
             this.Load += new System.EventHandler(this.Form1_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.microsoft_Access_DatabaseDataSet)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.билетыBindingSource)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView2)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.заказыBindingSource)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView3)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.залыBindingSource)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView4)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.кинотеатрыBindingSource)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView5)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.клиентыBindingSource)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView6)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.сеансыBindingSource)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView7)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.фильмыBindingSource)).EndInit();
             this.menuStrip1.ResumeLayout(false);
             this.menuStrip1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.фильмыBindingSource)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.microsoft_Access_DatabaseDataSet)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.сеансыBindingSource)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.клиентыBindingSource)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.кинотеатрыBindingSource)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.залыBindingSource)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.заказыBindingSource)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.билетыBindingSource)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -606,6 +624,8 @@
         private System.Windows.Forms.ToolStripMenuItem клиентыToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem сеансыToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem фильмыToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem купитьБилетToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem удалитьЗаписьToolStripMenuItem;
     }
 }
 
